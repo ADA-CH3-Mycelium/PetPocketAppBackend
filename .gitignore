@@ -1,0 +1,19 @@
+# Node
+node_modules/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Supabase
+.supabase/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
